@@ -582,13 +582,12 @@ This project is currently **private**. A formal open-source license (such as MIT
 
 ## 👨‍💻 Contact
 
-**Ritik JS**
+**Gaurav**
 
-- GitHub: [@Ritik-JS](https://github.com/Ritik-JS)
-- Email: your.email@example.com
-- LinkedIn: [Your LinkedIn Profile](https://linkedin.com/in/yourprofile)
+- GitHub: [@RezZUp](https://github.com/RezZup)
+- Email: gauravrajbhar2115@gmail.com
+- LinkedIn: [Your LinkedIn Profile](https://linkedin.com/in/gauravrajbhar00)
 
-**Project Link**: [https://github.com/Ritik-JS/Alumini](https://github.com/Ritik-JS/Alumini)
 
 ---
 
